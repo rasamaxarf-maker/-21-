@@ -1,0 +1,18 @@
+my_list = [1, 2, 3]
+print(my_list)
+my_list[0] = 100
+print(my_list)
+
+my_tuple = (1, 2, 3)
+print(my_tuple)
+try:
+    my_tuple[0] = 100
+except TypeError:
+    print("Ошибка: кортеж неизменяемый")
+
+my_string = "cat"
+print(my_string)
+try:
+    my_string[0] = "b"
+except TypeError:
+    print("Ошибка: строка неизменяемая")
