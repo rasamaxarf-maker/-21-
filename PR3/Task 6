@@ -1,0 +1,13 @@
+print("=== Анкета студента ===")
+full_name = input("Введите ФИО: ")
+group = input("Введите номер группы: ")
+age = int(input("Введите возраст: "))
+avg_score = float(input("Введите средний балл (например, 4.5): "))
+is_budget = input("Обучаетесь на бюджете? (да/нет): ").lower() == "да"
+
+print("\n--- Карточка студента ---")
+print("ФИО:", full_name, "| Тип:", type(full_name))
+print("Группа:", group, "| Тип:", type(group))
+print("Возраст:", age, "| Тип:", type(age))
+print("Средний балл:", avg_score, "| Тип:", type(avg_score))
+print("Бюджетная основа:", is_budget, "| Тип:", type(is_budget))
